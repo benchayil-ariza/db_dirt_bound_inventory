@@ -1,0 +1,95 @@
+:root {
+    --bg: #0b0b0b;
+    --sidebar-bg: #111111;
+    --card: #181818;
+    --accent: #e63946;
+    --text: #ffffff;
+    --muted: #888888;
+    --border: #282828;
+}
+
+body { 
+    font-family: 'Inter', -apple-system, sans-serif; 
+    background: var(--bg); 
+    color: var(--text); 
+    margin: 0; 
+    display: flex; 
+}
+
+/* SIDEBAR FIX */
+.sidebar { 
+    width: 260px; 
+    background: var(--sidebar-bg); 
+    height: 100vh; 
+    padding: 30px 20px; 
+    position: fixed; 
+    left: 0; 
+    top: 0; 
+    border-right: 1px solid var(--border);
+    box-sizing: border-box;
+}
+
+.sidebar h2 { color: var(--accent); letter-spacing: 1px; margin-bottom: 5px; }
+
+.nav-link {
+    display: block;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    background: #222;
+    color: var(--text);
+}
+
+/* MAIN CONTENT */
+.main { 
+    margin-left: 260px; /* Must match sidebar width */
+    padding: 40px; 
+    width: 100%;
+}
+
+.card { 
+    background: var(--card); 
+    padding: 25px; 
+    border-radius: 12px; 
+    border: 1px solid var(--border);
+}
+
+/* TABLE STYLING */
+table { width: 100%; border-collapse: collapse; }
+th { color: var(--muted); text-transform: uppercase; font-size: 12px; padding: 15px; border-bottom: 2px solid var(--border); text-align: left; }
+td { padding: 15px; border-bottom: 1px solid var(--border); }
+
+/* BUTTONS */
+.btn { 
+    background: var(--accent); 
+    color: white; 
+    padding: 10px 20px; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    display: inline-block;
+    border: none;
+}
+
+.btn-sm { padding: 5px 10px; font-size: 12px; }
+.btn-outline { background: transparent; border: 1px solid var(--border); color: var(--muted); }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+/* FORM INPUTS */
+input, select {
+    background: #222;
+    border: 1px solid var(--border);
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 14px; }
